@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portafolio audiovisual – Susan Denise Zúñiga Berríos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=Lora:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
+<style>
+:root{--sand:#EAE0CC;--beige:#F5EFE3;--olive:#5B6840;--olive-d:#3F4A2A;--earth:#9A6240;--ink:#2B2A24;--mut:#7A7566}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'DM Sans',system-ui,sans-serif;background:var(--beige);color:var(--ink);line-height:1.5}
+a{color:inherit;text-decoration:none}
+.eyebrow{font-size:.72rem;letter-spacing:.28em;text-transform:uppercase;color:var(--olive)}
+.serif{font-family:'Lora',Georgia,serif;font-weight:500}
+header.hero{background:var(--sand);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center;padding:clamp(28px,6vw,72px)}
+.hero .arch{aspect-ratio:3/4;max-height:80vh;width:100%;max-width:420px;justify-self:center;border-radius:999px 999px 14px 14px;overflow:hidden}
+.hero .arch img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.hero h1{font-size:clamp(2.2rem,5vw,3.8rem);line-height:1.05;color:var(--olive-d);margin:14px 0 18px}
+.hero .ig{color:var(--earth);font-size:1.05rem}
+.hero p{margin-top:22px;max-width:46ch;color:#3b3a33}
+.hero .stat{margin-top:26px;display:flex;gap:14px;align-items:baseline}
+.hero .stat b{font-family:'Lora',serif;font-size:2rem;color:var(--earth);font-weight:500}
+.hero .stat span{font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--mut)}
+section.works{padding:clamp(36px,6vw,80px) clamp(18px,5vw,72px)}
+section.works h2{font-size:clamp(1.6rem,3.2vw,2.4rem);color:var(--olive-d);margin:8px 0 6px}
+section.works .lead{color:var(--mut);margin-bottom:40px;font-size:.95rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:clamp(28px,4vw,52px) clamp(20px,3vw,40px)}
+.card .vid{position:relative;aspect-ratio:9/16;background:#000;border-radius:14px;overflow:hidden;box-shadow:0 6px 22px rgba(60,50,30,.2)}
+.card video{width:100%;height:100%;object-fit:cover;display:block;background:#000}
+.card .meta{padding-top:16px}
+.num{display:flex;gap:12px;align-items:baseline;font-family:'Lora',serif;color:var(--earth)}
+.num span{font-family:'DM Sans',sans-serif;font-size:.7rem;letter-spacing:.24em;text-transform:uppercase;color:var(--olive)}
+.card h3{font-size:1.35rem;line-height:1.2;color:var(--olive-d);margin:4px 0 6px}
+.card p{font-size:.92rem;color:#4a483e}
+footer.contact{background:var(--olive-d);color:var(--beige);padding:clamp(40px,7vw,90px) clamp(18px,5vw,72px)}
+footer .eyebrow{color:#C9BE9C}
+footer h2{font-size:clamp(1.8rem,4vw,3rem);line-height:1.1;margin:12px 0 30px}
+footer .row{margin-bottom:18px}
+footer small{display:block;font-size:.7rem;letter-spacing:.24em;text-transform:uppercase;color:#C9BE9C;margin-bottom:2px}
+footer a{border-bottom:1px solid rgba(245,239,227,.4)}
+@media(max-width:720px){header.hero{grid-template-columns:1fr}.hero .arch{max-width:300px}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="arch"><img src="posters/v3.jpg" alt="Susan Denise en la cordillera"></div>
+  <div>
+    <div class="eyebrow">Content Creator | Travel &amp; Tourism</div>
+    <h1 class="serif">Susan Denise<br>Zúñiga Berríos</h1>
+    <a class="ig" href="https://www.instagram.com/neenis.k/">@neenis.k</a>
+    <p>Creadora de contenido enfocada en viajes, turismo y experiencias. Una selección de trabajos audiovisuales realizados para redes sociales.</p>
+    <div class="stat"><b>33.300+</b><span>personas en<br>mi comunidad</span></div>
+  </div>
+</header>
+
+<section class="works">
+  <div class="eyebrow">Portafolio · Primavera–Verano 2026–2027</div>
+  <h2 class="serif">Selección de trabajos audiovisuales</h2>
+  <p class="lead">Toca play para ver cada video.</p>
+  <div class="grid" id="grid"></div>
+</section>
+
+<footer class="contact">
+  <div class="eyebrow">Contacto</div>
+  <h2 class="serif">Conversemos del próximo destino.</h2>
+  <div class="row"><small>Nombre</small>Susan Denise Zúñiga Berríos</div>
+  <div class="row"><small>Instagram</small><a href="https://www.instagram.com/neenis.k/">@neenis.k</a></div>
+  <div class="row"><small>Correo</small>szunigaberrios@gmail.com</div>
+  <div class="row"><small>Ubicación</small>Santiago, Chile</div>
+</footer>
+
+<script>
+var W=[
+ ['Santiago','Barrio París-Londres','Un paseo por calles adoquinadas y arquitectura patrimonial, con un patio de pavos reales y el Hop On Hop Off como hilo del recorrido.'],
+ ['Perú','Rumbo a Machu Picchu','Del viaje en tren a un pueblo rodeado de montañas, río y cascadas, hasta una noche de cena entre luces.'],
+ ['Cordillera','Laguna del Inca','Nieve, un lago de azul intenso, un almuerzo con vista y una parada para conocer llamas.'],
+ ['Santiago','Cerro Santa Lucía','Escaleras, terrazas y fuentes de un oasis urbano en pleno centro de Santiago.'],
+ ['Santiago','Catedral y campanarios','La Catedral de Santiago vista desde las alturas: escaleras de vidrio, campanarios y una perspectiva única.'],
+ ['Cordillera','Escapada a la montaña','Miradores, piscina con vista a la cordillera, gastronomía y rincones junto al río.'],
+ ['Santiago','Viña Santa Carolina','Jardines, bodega con barricas y una degustación para conocer la viña por dentro.']
+];
+var g=document.getElementById('grid');
+W.forEach(function(w,i){
+  var n=i+1,c=document.createElement('article');c.className='card';c.id='video-'+n;
+  c.innerHTML='<div class="vid"><video controls playsinline preload="none" poster="posters/v'+n+'.jpg" src="videos/v'+n+'.mp4"></video></div>'+
+  '<div class="meta"><div class="num">0'+n+'<span>'+w[0]+'</span></div><h3 class="serif">'+w[1]+'</h3><p>'+w[2]+'</p></div>';
+  g.appendChild(c);
+});
+document.addEventListener('play',function(e){
+  document.querySelectorAll('video').forEach(function(v){if(v!==e.target)v.pause();});
+},true);
+</script>
+</body>
+</html>
